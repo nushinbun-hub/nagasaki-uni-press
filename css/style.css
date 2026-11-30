@@ -1579,3 +1579,56 @@ footer{
     }
 
 }
+
+
+/* ==========================
+   スマートフォン：ヘッダー幅の調整
+========================== */
+
+@media (max-width: 768px) {
+
+    /* ヘッダーの隙間を少し縮小 */
+    .header-top {
+        gap: 5px;
+    }
+
+    /* お問い合わせボタンを小さくする */
+    .contact-button {
+        flex-shrink: 0;
+    }
+
+    .contact-button a {
+        font-size: 0.65rem;
+        padding: 6px 7px;
+        white-space: nowrap;
+    }
+
+    /* 検索ボックスの表示幅を確保 */
+    .search-box {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .search-box input {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+}
+
+/* 小さいスマートフォン */
+@media (max-width: 480px) {
+
+    .contact-button a {
+        font-size: 0.6rem;
+        padding: 5px 6px;
+    }
+
+    .header-top {
+        gap: 4px;
+    }
+
+}
