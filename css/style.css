@@ -1533,3 +1533,49 @@ footer{
 
 }
 
+/* ==========================
+   お問い合わせボタン
+========================== */
+
+.contact-button {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.contact-button a {
+    display: inline-block;
+    background: #24558a;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.contact-button a:hover {
+    background: #183c65;
+}
+
+
+/* スマートフォン対応 */
+
+@media (max-width: 768px) {
+
+    .contact-button a {
+        font-size: 0.75rem;
+        padding: 8px 10px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-button a {
+        font-size: 0.7rem;
+        padding: 7px 8px;
+    }
+
+}
